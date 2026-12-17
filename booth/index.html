@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5f5f1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>MOONDROP Booth · 展会平板安装</title>
+<style>
+:root{--ink:#29332f;--muted:#536059;--line:#dfe2da;--gold:#f4cd68;--paper:#f5f5f1;font:16px/1.6 system-ui,"PingFang SC","Noto Sans SC",sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html[lang=zh-Hans] [lang=en],html[lang=en] [lang=zh-Hans]{display:none}
+body{margin:auto;width:min(1080px,90%)}
+header,footer,.get,button{display:flex;align-items:center;justify-content:space-between;gap:1em}
+header{padding:clamp(16px,3vw,32px) 0;border-bottom:1px solid var(--line)}
+header strong{font:800 clamp(18px,2.2vw,24px) Arial,sans-serif;letter-spacing:.09em}
+a,button,summary{color:inherit;cursor:pointer;text-underline-offset:.25em;touch-action:manipulation}
+button{background:transparent;font:inherit;font-size:15px;font-weight:600;padding:8px 16px;border:1px solid #c6cec4;border-radius:12px;min-height:44px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #806007;outline-offset:4px}
+main{display:grid;grid-template-columns:1fr 1.08fr;align-items:center;gap:clamp(32px,6vw,88px);margin:clamp(36px,7vw,88px) 0}
+.mark{width:clamp(65px,7vw,88px);border-radius:24%;display:block}
+h1{font:600 clamp(33px,4.45vw,54px)/1.07 Arial,sans-serif;letter-spacing:-.05em;margin:24px 0 10px}
+p{margin:0;color:var(--muted)}
+.meta{font-size:clamp(15px,1.75vw,18px)}
+.get{margin:30px 0 14px;padding:17px 22px;border-radius:16px;background:var(--gold);text-decoration:none;font-weight:700;font-size:19px}
+.get svg{flex:none;width:25px}
+.get small{margin-left:auto;font-size:15px;font-weight:500}
+.get:hover,button:hover{filter:brightness(.95)}
+button:hover{background:white}
+aside{font-size:15px;color:var(--muted)}
+ol{list-style:none;margin:0;padding:0;counter-reset:step}
+li{position:relative;counter-increment:step;padding-left:51px}
+li::before{content:counter(step,decimal-leading-zero);position:absolute;left:0;top:.15em;font:600 17px/1.45 ui-monospace,monospace;color:var(--muted);border-bottom:3px solid var(--gold)}
+li+li{margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}
+li+li::before{top:calc(22px + .15em)}
+h2{font-size:21px;line-height:1.45;margin:0 0 6px}
+li b{font-weight:600;color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:20px 0 28px;align-items:start;font-size:14px;color:var(--muted)}
+footer a{white-space:nowrap}
+code{display:block;overflow-wrap:anywhere;font-size:13px;max-width:480px;margin-top:10px}
+@media(max-width:760px){body{width:min(88%,510px)}main{display:block;margin:28px 0 32px}.mark{width:57px}h1{font-size:clamp(28px,8.3vw,40px);margin-top:18px}.get{padding:15px 16px;gap:10px;margin:22px 0 12px;font-size:18px}.get small{font-size:14px}ol{margin-top:30px}li{padding-left:38px}h2{font-size:18px}li p{font-size:15px}li::before{font-size:15px}footer{flex-wrap:wrap;gap:12px}}
+</style>
+</head>
+<body>
+<header>
+<strong>MOONDROP</strong>
+<button type="button" id="lang" hidden><span lang="zh-Hans">English</span><span lang="en">简体中文</span></button>
+</header>
+<main>
+<section>
+<svg class="mark" viewBox="0 0 108 108" fill="none" aria-hidden="true"><path fill="#f4cf67" d="M0 0H108V108H0Z"/><path stroke="#27322e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M23 77V31L54 63L85 31V77"/></svg>
+<h1>MOONDROP Booth</h1>
+<p class="meta">Android 10+　·　0.1.36-test</p>
+<a class="get" href="https://github.com/Changer8844/moondrop-channel-training/releases/download/booth-v37/MOONDROP-Booth-37.apk">
+<span lang="zh-Hans">下载安卓版 APK</span><span lang="en">Download APK</span><small>14 MB</small>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+</a>
+<aside lang="zh-Hans">首次安装或从旧版升级，请先连接可访问 GitHub 的网络。展品资料需要另行下载。</aside>
+<aside lang="en">Connect to a network that can reach GitHub before installing or updating. Product files download separately.</aside>
+</section>
+<ol lang="zh-Hans" aria-label="展会平板设置">
+<li><h2>安装或更新</h2><p>在「下载」中打开 APK，核对应用名后点「安装」。已装旧版请选<b>「更新」</b>，保留原应用和曲库。</p></li>
+<li><h2>备齐离线资料</h2><p>在选品页点<b>「下载全部资料」</b>，等待显示「已可离线使用」。首批 12 款约 108.5 MB。产品页连点左上角 MOONDROP 三次可返回选品页。</p></li>
+<li><h2>设置试听音乐</h2><p>将 FLAC 或 WAV 放入 <b>Music/MOONDROP</b>，点「选择文件夹」授权。连接蓝牙耳机，断网试播一首。</p></li>
+</ol>
+<ol lang="en" aria-label="Tablet setup">
+<li><h2>Install or update</h2><p>Open the APK in Downloads and check the app name. Tap <b>Install</b> or, if already installed, <b>Update</b>. Keep the existing app and music library.</p></li>
+<li><h2>Prepare for offline use</h2><p>Tap <b>Download all</b> on the product list and wait for <b>Ready offline</b>. The first 12 products are 108.5 MB. From a product page, tap MOONDROP three times to return to the list.</p></li>
+<li><h2>Set up music</h2><p>Put FLAC or WAV files in <b>Music/MOONDROP</b>. Tap <b>Choose folder</b> to grant access. Connect Bluetooth headphones and play a track offline.</p></li>
+</ol>
+</main>
+<footer>
+<details><summary><span lang="zh-Hans">安装包校验值</span><span lang="en">Verify the APK</span> · SHA-256</summary><code>a8cb77daff9b238b0a01666090fa0786bd99d7bd891cb91f963e78a37cece4eb</code></details>
+<a href="https://github.com/Changer8844/moondrop-channel-training/releases/tag/booth-v37"><span lang="zh-Hans">GitHub 发布页</span><span lang="en">GitHub release</span> ↗</a>
+</footer>
+<script>
+const root = document.documentElement, toggle = document.getElementById('lang');
+function show(language) {
+  root.lang = language;
+  document.title = language === 'en' ? 'MOONDROP Booth · Android tablet setup' : 'MOONDROP Booth · 展会平板安装';
+}
+if (!navigator.language.toLowerCase().startsWith('zh')) show('en');
+toggle.hidden = false;
+toggle.onclick = () => show(root.lang === 'en' ? 'zh-Hans' : 'en');
+</script>
+</body>
+</html>
